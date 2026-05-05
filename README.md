@@ -1,5 +1,7 @@
 # Custom x86-64 Static ELF Linker
 
+*Source code is private per Columbia University policy. This document outlines the system design and core implementation details.*
+
 ## Overview
 This project implements a custom static linker designed for 64-bit x86 Executable and Linkable Format (ELF) binaries. The system acts as a specialized compilation pipeline stage, ingesting multiple relocatable object files (`.o`), resolving symbols and memory addresses across them, and outputting a fully assembled, statically linked executable (`a.out`). 
 
